@@ -13,10 +13,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "lint": "astro check && eslint \"**/*.{js,ts,astro}\"",
-    "lint:fix": "eslint \"**/*.{js,ts,astro}\" --fix",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "check": "astro check && biome check",
+    "check:fix": "biome check --write"
   },
   "author": {
     "name": "Maxence 'mqxewww' NOIZET",
@@ -33,36 +31,12 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "2.6.9",
     "@tailwindcss/vite": "^4.3.5",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
-    "eslint-plugin-astro": "^3.2.3",
-    "prettier": "^3.10.1",
-    "prettier-plugin-astro": "^1.1.2",
-    "prettier-plugin-organize-imports": "^4.3.0",
-    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript": "^6.0.3"
   },
   "overrides": {
     "@emnapi/runtime": "1.11.3"
-  },
-  "prettier": {
-    "singleQuote": false,
-    "printWidth": 100,
-    "plugins": [
-      "prettier-plugin-organize-imports",
-      "prettier-plugin-astro",
-      "prettier-plugin-tailwindcss"
-    ],
-    "overrides": [
-      {
-        "files": "*.astro",
-        "options": {
-          "parser": "astro"
-        }
-      }
-    ]
   }
 }
