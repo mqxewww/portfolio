@@ -10,7 +10,6 @@ updates:
       dependencies:
         patterns: ["*"]
     ignore:
-      # TODO: remove once astro check supports TypeScript 7
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
 
